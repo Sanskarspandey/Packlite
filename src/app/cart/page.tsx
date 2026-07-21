@@ -196,7 +196,7 @@ export default function CartPage() {
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded p-3 mb-4 text-xs text-green-800">
-              <strong>✓ Free Delivery</strong> on all bulk orders in NCR region
+              <strong>✓ Free Delivery</strong> on all bulk orders in Mumbai
             </div>
 
             <Link

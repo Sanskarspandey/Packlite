@@ -184,7 +184,7 @@ export default function GetQuotePage() {
           </h2>
           <ul className="space-y-2 text-sm text-blue-800">
             <li>• For larger quantity orders, we often provide reduced rates.</li>
-            <li>• Free delivery may be applicable for bulk orders within Gurugram & NCR.</li>
+            <li>• Free delivery may be applicable for bulk orders within Mumbai.</li>
             <li>• All details, including final pricing, delivery, and GST, will be communicated by our team after you submit this inquiry.</li>
             <li>• You must add at least one product item to this RFQ.</li>
           </ul>

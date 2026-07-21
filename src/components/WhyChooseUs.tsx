@@ -16,7 +16,7 @@ const features = [
   {
     icon: <Truck className="h-12 w-12 text-primary mx-auto mb-4" strokeWidth={1.5} />,
     title: "Reliable & Fast",
-    description: "Prompt delivery across Gurugram and surrounding areas.",
+    description: "Prompt delivery across Mumbai and surrounding areas.",
   },
   {
     icon: <Tags className="h-12 w-12 text-primary mx-auto mb-4" strokeWidth={1.5} />,

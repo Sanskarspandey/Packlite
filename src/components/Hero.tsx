@@ -22,7 +22,7 @@ export default function Hero() {
             See Product Categories
           </Link>
           <Link 
-            href="/customization" 
+            href="/get-quote" 
             className="px-8 py-3 bg-white/10 border border-white text-white font-semibold rounded-md hover:bg-white/20 transition-colors"
           >
             Get Custom Quote

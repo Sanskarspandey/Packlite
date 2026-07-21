@@ -9,9 +9,9 @@ export default function Footer() {
   const companyName = "Ariv Packlite Pvt Ltd";
   const brandName = "Packlite";
   const slogan = "Packing Trust";
-  const address = "C-5, Ram Vihar, Dhanwapur, Sector 104, Gurgaon - 122001, Gurugram, Haryana, India";
-  const email = "aryanenterprises721@gmail.com";
-  const phone = "+91 75035 42703";
+  const address = "702 HariDarshan , Ambewadi , Old Nagardas Road , Andheri East , Mumbai - 400069 ";
+  const email = "sanskar.p.work@gmail.com";
+  const phone = "+91 93729 48245";
 
   return (
     <footer className="bg-dark text-light-gray text-sm">

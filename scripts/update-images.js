@@ -122,3 +122,4 @@ updateProductImages()
   .finally(async () => {
     await prisma.$disconnect();
   });
+

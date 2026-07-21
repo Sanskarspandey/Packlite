@@ -55,7 +55,7 @@ export default function AboutPage() {
                 Welcome to <strong>Packlite</strong>, a flagship brand by <strong>Ariv Packlite Pvt Ltd</strong>. Founded
                 with a vision to simplify and enhance the packaging experience
                 for businesses of all sizes, we have grown to become a trusted
-                name in Gurugram, Haryana, and across the NCR region for quality packaging materials.
+                name in Mumbai,Maharashtra for quality packaging materials.
               </p>
               <p>
                 Our journey began with a simple goal: to provide durable,
@@ -100,13 +100,13 @@ export default function AboutPage() {
               <div className="bg-gradient-to-br from-blue-50 to-indigo-50 p-8 rounded-xl shadow-lg">
                 <div className="text-center">
                   <div className="w-20 h-20 bg-primary rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">
-                    VK
+                    SP
                   </div>
-                  <h4 className="text-xl font-semibold text-dark">Vivek Kumar</h4>
+                  <h4 className="text-xl font-semibold text-dark">Sanjiv Pandey</h4>
                   <p className="text-primary italic mb-3">Director & Founder</p>
                   <p className="text-medium-gray text-sm">
                     With a passion for service and a deep understanding of the
-                    packaging industry, Vivek Kumar leads Ariv Packlite Pvt Ltd with
+                    packaging industry, Sanjiv Pandey leads Ariv Packlite Pvt Ltd with
                     a commitment to excellence and customer satisfaction.
                   </p>
                 </div>
@@ -116,17 +116,17 @@ export default function AboutPage() {
               <div className="bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-xl shadow-lg">
                 <div className="text-center">
                   <div className="w-20 h-20 bg-purple-600 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">
-                    AY
+                    SP
                   </div>
-                  <h4 className="text-xl font-semibold text-dark">Aryan</h4>
+                  <h4 className="text-xl font-semibold text-dark">Sanskar Pandey</h4>
                   <p className="text-purple-600 italic mb-3">CTO & Co-Founder</p>
                   <p className="text-medium-gray text-sm mb-3">
                     Leading our technology initiatives and digital transformation,
-                    Aryan brings innovation and technical excellence to our operations,
+                    Sanskar brings innovation and technical excellence to our operations,
                     ensuring seamless customer experience through cutting-edge solutions.
                   </p>
                   <a href="mailto:aryannnyadavvv@gmail.com" className="text-sm text-purple-600 hover:text-purple-800">
-                    aryannnyadavvv@gmail.com
+                    sanskar.p.work@gmail.com
                   </a>
                 </div>
               </div>

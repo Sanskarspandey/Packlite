@@ -11,7 +11,7 @@ function getResendClient() {
 }
 
 const FROM_EMAIL = process.env.FROM_EMAIL || 'onboarding@resend.dev';
-const ADMIN_EMAIL = process.env.ADMIN_EMAIL || 'packlite.aryan@gmail.com';
+const ADMIN_EMAIL = process.env.ADMIN_EMAIL || 'sanskar.p.work@gmail.com';
 const COMPANY_NAME = 'Packlite - Ariv Packlite Pvt Ltd';
 
 interface QuoteData {
@@ -116,9 +116,9 @@ export async function sendQuoteConfirmation(quoteData: QuoteData) {
             
             <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 2px solid #e5e7eb;">
               <h3 style="color: #374151; margin-bottom: 15px;">Contact Us</h3>
-              <p style="margin: 5px 0;"><strong>Phone:</strong> +91 75035 42703</p>
-              <p style="margin: 5px 0;"><strong>Email:</strong> aryanenterprises721@gmail.com</p>
-              <p style="margin: 5px 0;"><strong>Address:</strong> C-5, Ram Vihar, Dhanwapur, Sector 104, Gurgaon - 122001</p>
+              <p style="margin: 5px 0;"><strong>Phone:</strong> +91 93729 48245</p>
+              <p style="margin: 5px 0;"><strong>Email:</strong> sanskar.p.work@gmail.com</p>
+              <p style="margin: 5px 0;"><strong>Address:</strong> 702 HariDarshan, Ambewadi ,Old Nagardas Road, Andheri East, Mumbai - 400069</p>
               <p style="margin: 15px 0 5px 0;"><strong>GST No:</strong> 06DVHPK8768L1ZQ</p>
             </div>
             

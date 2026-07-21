@@ -23,7 +23,7 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   title: "Packlite - Ariv Packlite Pvt Ltd - Packing Trust",
-  description: "High-quality packaging materials in Gurgaon: corrugated boxes, bubble wrap, tapes, and custom solutions.",
+  description: "High-quality packaging materials in Mumbai: corrugated boxes, bubble wrap, tapes, and custom solutions.",
 };
 
 export default function RootLayout({

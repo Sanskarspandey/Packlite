@@ -97,15 +97,15 @@ export default function ContactPage() {
               <h3 className="text-2xl font-semibold text-dark mb-4">Our Information</h3>
               <div className="flex items-start">
                 <MapPin className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
-                <p className="ml-4 text-medium-gray">C-5, Ram Vihar, Dhanwapur, Sector 104, Gurgaon - 122001, Gurugram, Haryana, India</p>
+                <p className="ml-4 text-medium-gray">702 HariDarshan ,Ambewadi ,Old Nagardas Road, Andheri East , Mumbai , Maharashtra ,India</p>
               </div>
               <div className="flex items-center">
                 <Phone className="h-6 w-6 text-primary flex-shrink-0" />
-                <a href="tel:+917503542703" className="ml-4 text-medium-gray hover:text-primary">+91 75035 42703</a>
+                <a href="tel:+917503542703" className="ml-4 text-medium-gray hover:text-primary">+91 93729 48245</a>
               </div>
               <div className="flex items-center">
                 <Mail className="h-6 w-6 text-primary flex-shrink-0" />
-                <a href="mailto:aryanenterprises721@gmail.com" className="ml-4 text-medium-gray hover:text-primary">aryanenterprises721@gmail.com</a>
+                <a href="mailto:aryanenterprises721@gmail.com" className="ml-4 text-medium-gray hover:text-primary">sanskar.p.work@gmail.com</a>
               </div>
               <div className="flex items-start pt-6 border-t border-light-gray">
                 <Building className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
