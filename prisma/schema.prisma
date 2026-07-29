@@ -1,9 +1,3 @@
-// This is your Prisma schema file,
-// learn more about it in the docs: https://pris.ly/d/prisma-schema
-
-// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
-// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
-
 generator client {
   provider = "prisma-client-js"
   output   = "../src/generated/prisma"
@@ -34,16 +28,16 @@ model Variant {
   sku               String        @unique
   size              String
   basePrice         Float
-  currentStock      Int           @default(0)
-  minStockThreshold Int           @default(0)
   productId         Int
-  product           Product       @relation(fields: [productId], references: [id], onDelete: Cascade)
   createdAt         DateTime      @default(now())
   updatedAt         DateTime      @updatedAt
+  currentStock      Int           @default(0)
   lastOrderAt       DateTime?
   lastQuoteAt       DateTime?
+  minStockThreshold Int           @default(0)
   orderItems        OrderItem[]
   stockLedgers      StockLedger[]
+  product           Product       @relation(fields: [productId], references: [id], onDelete: Cascade)
 
   @@index([productId])
 }
@@ -51,16 +45,16 @@ model Variant {
 model StockLedger {
   id            Int               @id @default(autoincrement())
   variantId     Int
-  variant       Variant           @relation(fields: [variantId], references: [id], onDelete: Cascade)
   adminId       Int
-  admin         Admin             @relation(fields: [adminId], references: [id], onDelete: Cascade)
   changeType    StockChangeType
-  source        StockUpdateSource
   previousStock Int
   newStock      Int
   delta         Int
   reason        String?
   createdAt     DateTime          @default(now())
+  source        StockUpdateSource
+  admin         Admin             @relation(fields: [adminId], references: [id], onDelete: Cascade)
+  variant       Variant           @relation(fields: [variantId], references: [id], onDelete: Cascade)
 
   @@index([variantId])
   @@index([adminId])
@@ -78,23 +72,19 @@ model Admin {
 }
 
 model Customer {
-  id          Int     @id @default(autoincrement())
-  email       String  @unique
+  id          Int      @id @default(autoincrement())
+  email       String   @unique
   password    String
   name        String
   phone       String?
   companyName String?
-
-  // Default delivery address
-  address String?
-  city    String?
-  state   String?
-  pincode String?
-
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
-
-  orders Order[]
+  address     String?
+  city        String?
+  state       String?
+  pincode     String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  orders      Order[]
 
   @@index([email])
 }
@@ -115,50 +105,42 @@ model QuoteRequest {
 model QuoteRequestItem {
   id             Int          @id @default(autoincrement())
   quoteRequestId Int
-  quoteRequest   QuoteRequest @relation(fields: [quoteRequestId], references: [id], onDelete: Cascade)
   productType    String
   dimensions     String?
   quantity       String
   notes          String?
   createdAt      DateTime     @default(now())
+  quoteRequest   QuoteRequest @relation(fields: [quoteRequestId], references: [id], onDelete: Cascade)
 
   @@index([quoteRequestId])
 }
 
 model Order {
-  id          Int    @id @default(autoincrement())
-  orderNumber String @unique
-
-  // Link to customer account (null for guest orders)
-  customerId Int?
-  customer   Customer? @relation(fields: [customerId], references: [id])
-
-  customerName  String
-  customerEmail String
-  customerPhone String
-  companyName   String?
-
+  id              Int         @id @default(autoincrement())
+  orderNumber     String      @unique
+  customerName    String
+  customerEmail   String
+  customerPhone   String
+  companyName     String?
   deliveryAddress String?
   deliveryCity    String?
   deliveryState   String?
   deliveryPincode String?
-
-  status         OrderStatus @default(PENDING)
-  subtotal       Float
-  discount       Float       @default(0)
-  deliveryCharge Float       @default(0)
-  totalAmount    Float
-
-  notes      String?
-  adminNotes String?
-
-  createdAt   DateTime  @default(now())
-  updatedAt   DateTime  @updatedAt
-  confirmedAt DateTime?
-  shippedAt   DateTime?
-  deliveredAt DateTime?
-
-  items OrderItem[]
+  status          OrderStatus @default(PENDING)
+  subtotal        Float
+  discount        Float       @default(0)
+  deliveryCharge  Float       @default(0)
+  totalAmount     Float
+  notes           String?
+  adminNotes      String?
+  createdAt       DateTime    @default(now())
+  updatedAt       DateTime    @updatedAt
+  confirmedAt     DateTime?
+  shippedAt       DateTime?
+  deliveredAt     DateTime?
+  customerId      Int?
+  customer        Customer?   @relation(fields: [customerId], references: [id])
+  items           OrderItem[]
 
   @@index([orderNumber])
   @@index([customerEmail])
@@ -166,21 +148,18 @@ model Order {
 }
 
 model OrderItem {
-  id      Int   @id @default(autoincrement())
-  orderId Int
-  order   Order @relation(fields: [orderId], references: [id], onDelete: Cascade)
-
-  variantId Int
-  variant   Variant @relation(fields: [variantId], references: [id])
-
+  id          Int      @id @default(autoincrement())
+  orderId     Int
+  variantId   Int
   productName String
   variantSize String
   quantity    Int
   unitPrice   Float
-  discount    Float  @default(0)
+  discount    Float    @default(0)
   totalPrice  Float
-
-  createdAt DateTime @default(now())
+  createdAt   DateTime @default(now())
+  order       Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  variant     Variant  @relation(fields: [variantId], references: [id])
 
   @@index([orderId])
   @@index([variantId])

@@ -26,6 +26,8 @@ export default async function ProductsPage() {
     },
   });
 
+  console.log("Products fetched:", products.length);
+
   // Group products by category
   const productsByCategory: { [key: string]: typeof products } = {};
 
@@ -41,6 +43,9 @@ export default async function ProductsPage() {
 
   return (
     <>
+    <p className="text-red-500 text-xl">
+  Products fetched: {products.length}
+</p>
       <ProductNav categories={categories} />
 
       <main className="container mx-auto p-4">
@@ -86,3 +91,4 @@ export default async function ProductsPage() {
     </>
   );
 }
+
