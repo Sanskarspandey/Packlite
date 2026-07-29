@@ -48,3 +48,12 @@ next-env.d.ts
 # .gitignore (add to the end of the file)
 
 .env
+
+# Prisma generated client
+src/generated/prisma/
+
+# Next.js
+.next/
+
+# Node modules
+node_modules/
